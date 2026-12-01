@@ -1,3 +1,4 @@
+
 name: Build LetsFlash APK
 
 on:
@@ -28,8 +29,8 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Install Capacitor Android
-        run: npm install @capacitor/android
+      - name: Build web assets
+        run: npm run build
 
       - name: Add Android platform
         run: npx cap add android
